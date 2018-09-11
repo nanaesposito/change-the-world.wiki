@@ -1,0 +1,1 @@
+Aqui teremos os detalhes da infra e arquitetura do projeto
