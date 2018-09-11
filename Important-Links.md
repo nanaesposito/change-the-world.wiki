@@ -1,4 +1,4 @@
-Here you an put any relevant link that might help:
+Here you can put any relevant link that might help:
 
 # Project Management 
 * [Slack](https://mudeomundo.slack.com/messages)
