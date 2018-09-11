@@ -1,0 +1,1 @@
+Below are the main functionalities we want to explore on our MVP:
