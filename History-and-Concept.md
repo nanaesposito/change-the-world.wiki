@@ -1,5 +1,3 @@
-# Projeto
-
 O Mude o Mundo (Change the world) surgiu de várias cabeças e uma mesma vontade, que, em parceria com a Solar Social está criando uma plataforma para conectar quem quer fazer o bem a quem precisa de ajuda.
 
 Somos um buscador de causas sociais que oferece praticidade, informação e segurança.
