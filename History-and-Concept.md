@@ -2,5 +2,5 @@ O Mude o Mundo (Change the world) surgiu de várias cabeças e uma mesma vontade
 
 Somos um buscador de causas sociais com foco na **praticidade, informação e segurança**.
 
-Confira tudo sobre o projeto [Mude o Mundo](https://docs.google.com/uc?export=download&id=0BzW4ZkRLX_WeSWhmM1IwYlBBTXhxQ1JiSnlOYVZJQUZuX2J3)
+Confira tudo sobre o projeto [Mude o Mundo](https://docs.google.com/uc?export=download&id=https://drive.google.com/open?id=1vSXnWfc-bSMwL7mX3IWAaMMs8hxvyxDy) 
 
