@@ -2,7 +2,11 @@ Abaixo as funcionalidades iniciais do nosso MVP:
 
 
 ## 1. Premissas
-**1.1**  Obrigatório que toda a causa tenha foto de capa
+**1.1** Obrigatório que toda a causa tenha foto de capa
+
+**1.2** Uma causa pode ser **classificada** em: ação, história e ONG
+
+**1.3** Tipo de causa define a quem a causa atende, por exemplo, crianças carentes, idosos, câncer e etc.
 
 ## 2. Homepage do App
 ### 2.1 Tags de classificação da causa
@@ -18,7 +22,10 @@ Abaixo as funcionalidades iniciais do nosso MVP:
 ### 2.3 Cards de causas
 **2.3.1** Deve exibir uma lista de cards com carregamento on demand, de acordo com a rolagem do usuário
 
-**2.3.2** A exibição deve ser por geolocalização e data da ação
+**2.3.2** A exibição deve ser filtrada por geolocalização e data da ação
 
+**2.3.3** Cada card deve conter: uma foto ou duas fotos, nome, headline (limitar caracterers), endereço, telefone, link para site, tipos de causa (tags), tag classificação (ação, história e ONG), 
+
+**2.3.4** Para implantação posterior: _ícone de tipo de ajuda (produtos, serviço e doação), ao clicar no ícone abre a lista de opções_
 
 
