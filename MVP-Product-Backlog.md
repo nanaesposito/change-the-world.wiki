@@ -10,6 +10,8 @@ Abaixo as funcionalidades iniciais do nosso MVP:
 
 **1.4 Forma de ajuda** define como o usuário pode ajudar: financeira, produtos ou serviços
 
+**1.5** Usuário não precisa se logar para acessar as funcionalidades de home, mapa e busca
+
 ## 2 Homepage do App
 ### 2.1 Tags de classificação da causa
 **2.1.1** Exibir tags para filtrar a exibição do carrossel e dos cards. As opções são: ação, história e ONG
