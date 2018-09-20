@@ -1,10 +1,24 @@
-Below are the main functionalities we want to explore on our MVP:
+Abaixo as funcionalidades iniciais do nosso MVP:
 
-## 1. Eu, como iniciativa social, quero cadastrar minhas informações e necessidades para que voluntários possam me encontrar
-**1.1** Ao cadastrar uma nova iniciativa, deve cadastrar obrigatoriamente: Nome, endereço (trazido ao digitar o CEP), email, site, telefone, causa que suporta (pode ser mais de uma), descrição, categoria (ONG, associação ou grupo informal)
 
-**1.2** O cadastro de CNPJ deve ser opcional, validado pelo sistema e não editável
+## 1. Premissas
+**1.1**  Obrigatório que toda a causa tenha foto de capa
 
-**1.3** Cadastro opcional: fotos, perfis em redes sociais (facebook, instagram)
+## 2. Homepage do App
+### 2.1 Tags de classificação da causa
+**2.1.1** Exibir tags para filtrar a exibição do carrossel e dos cards. As opções são: ação, história e ONG
 
-**1.4** Ao entrar nessa página, o sistema deve exibir uma recomendação de como preencher o formulário
+**2.1.2** Caso o usuário selecione uma (ou mais) deve filtrar o conteúdo da home
+
+### 2.2 Carrossel
+**2.2.1** Deve exibir as últimas causas vistas pelo usuário. Caso seja a primeira vez no app, deve exibir as causas mais próximas considerando a geolocalização atual
+
+**2.2.2** Deve também mostrar coisas semelhantes aos itens buscados anteriormente, baseado no tipo de causa, tipo de ajuda, geolocalização (100km) e data próxima
+
+### 2.3 Cards de causas
+**2.3.1** Deve exibir uma lista de cards com carregamento on demand, de acordo com a rolagem do usuário
+
+**2.3.2** A exibição deve ser por geolocalização e data da ação
+
+
+
